@@ -2144,3 +2144,111 @@ img {
   color: var(--gold-primary);
   font-size: 1.1rem;
 }
+
+/* =========================================
+   ABOUT PAGE: 5-COLUMN VERTICAL TIMELINE CARDS
+========================================= */
+@media (min-width: 992px) {
+  .row-cols-lg-5 .timeline-card {
+    padding: 2.25rem 1.25rem;
+    min-height: 360px; /* Makes each card a taller vertical box */
+    display: flex;
+    flex-direction: column;
+  }
+
+  .row-cols-lg-5 .timeline-card h3 {
+    font-size: 1.05rem;
+    line-height: 1.35;
+    min-height: 44px; /* Aligns paragraph starting height across all 5 cards */
+  }
+
+  .row-cols-lg-5 .timeline-card p {
+    font-size: 0.85rem;
+    line-height: 1.6;
+  }
+}
+
+/* =========================================
+   FOOTER: CENTER LOGO & SUBTITLE OVER ABOUT TEXT
+========================================= */
+.site-footer .brand-wrapper {
+  padding-right: 1.5rem; /* Matches pe-lg-4 on the About paragraph below */
+}
+
+.site-footer .footer-logo-symbol,
+.site-footer .footer-logo-symbol + .brand-subtitle {
+  transform: translateX(-28px);
+}
+
+@media (max-width: 991.98px) {
+  .site-footer .brand-wrapper {
+    padding-right: 0;
+  }
+
+  .site-footer .footer-logo-symbol,
+  .site-footer .footer-logo-symbol + .brand-subtitle {
+    transform: translateX(-12px);
+  }
+}
+
+/* =========================================
+   FOOTER: COMPACT EQUAL GAPS & LOGO CENTERING
+========================================= */
+@media (min-width: 992px) {
+  .site-footer .footer-columns-row {
+    justify-content: space-between;
+    padding-right: 3rem;
+  }
+
+  .site-footer .brand-wrapper {
+    padding-right: 1.5rem;
+  }
+
+  .site-footer .footer-logo-symbol,
+  .site-footer .footer-logo-symbol + .brand-subtitle {
+    transform: translateX(-18px);
+  }
+}
+
+@media (max-width: 991.98px) {
+  .site-footer .brand-wrapper {
+    padding-right: 0;
+  }
+
+  .site-footer .footer-logo-symbol,
+  .site-footer .footer-logo-symbol + .brand-subtitle {
+    transform: translateX(-12px);
+  }
+}
+
+/* =========================================
+   TOP BAR: LARGER LOGO SIZE
+========================================= */
+.top-bar .brand-symbol {
+  width: 210px;
+  height: 46px;
+  padding: 6px 10px;
+}
+
+/* Keep the sticky navbar aligned directly below the taller top bar */
+@media (min-width: 768px) {
+  .navbar-custom {
+    top: 61px;
+  }
+}
+
+/* =========================================
+   TOP BAR: CENTER LOGO OVER NAVBAR BRAND TEXT
+========================================= */
+.top-bar .brand-symbol {
+  margin-left: -2;
+  transform: translateX(-12px);
+}
+
+/* =========================================
+   TOP BAR: EXACT CENTER OVER NAVBAR BRAND
+========================================= */
+.top-bar .brand-symbol {
+  margin-left: 0px;
+  transform: translateX(-20px);
+}
