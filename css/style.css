@@ -126,14 +126,14 @@ img {
   margin-bottom: 0.75rem;
 }
 
-.section-eyebrow::before,
+/* .section-eyebrow::before,
 .section-eyebrow.with-lines::after {
   content: "";
   display: inline-block;
   width: 24px;
   height: 2px;
   background-color: var(--gold-primary);
-}
+} */
 
 .section-title {
   font-size: 2.35rem;
@@ -2251,4 +2251,29 @@ img {
 .top-bar .brand-symbol {
   margin-left: 0px;
   transform: translateX(-20px);
+}
+
+/* =========================================
+   NAVBAR: REDUCE ARTEEVA BRAND TEXT SIZE
+========================================= */
+.navbar-custom .brand-title {
+  font-size: 1.25rem !important; /* Reduced from inline 1.65rem */
+  letter-spacing: 0.18em !important;
+  margin-right: -0.18em !important; /* Keeps text centered above the subtitle */
+}
+
+/* =========================================
+   NAVBAR: INCREASE SUBTITLE TEXT SIZE
+========================================= */
+.navbar-custom .brand-subtitle {
+  font-size: 0.7rem !important; /* Increased from inline 0.58rem */
+  letter-spacing: 0.08em !important;
+}
+
+/* =========================================
+   TOP BAR: RE-CENTER LOGO OVER WIDER SUBTITLE
+========================================= */
+.top-bar .brand-symbol {
+  margin-left: 0px;
+  transform: translateX(-9px);
 }
