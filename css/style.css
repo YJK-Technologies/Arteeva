@@ -2277,3 +2277,32 @@ img {
   margin-left: 0px;
   transform: translateX(-9px);
 }
+
+/* =========================================
+   FOOTER: UNIVERSAL RESPONSIVE ALIGNMENT FIX
+========================================= */
+.site-footer .footer-columns-row {
+  padding-right: 0 !important;
+}
+
+.site-footer .brand-wrapper {
+  width: 100%;
+  padding-right: 0;
+  align-items: center;
+  text-align: center;
+}
+
+.site-footer .footer-logo-symbol,
+.site-footer .footer-logo-symbol + .brand-subtitle {
+  transform: none !important;
+}
+
+@media (min-width: 992px) {
+  .site-footer .footer-columns-row {
+    justify-content: space-between !important;
+  }
+
+  .site-footer .brand-wrapper {
+    padding-right: 1.5rem; /* Matches pe-lg-4 on the About paragraph */
+  }
+}
